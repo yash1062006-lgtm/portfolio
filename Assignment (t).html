@@ -1,0 +1,184 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YASH PATEL</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url("webpage.jpg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      font-family: "Times New Roman";
+      color: white;
+    }
+    header {
+      position: fixed;
+      top: 10px;
+      width: 95%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 10px;
+    }
+    h1 {
+      font-size: 26px;
+      color: white;
+    }
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    ul li {
+      font-size: 18px;
+      font-weight: bold;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: grey;
+    }
+    section {
+      min-height: 100vh;
+      padding: 80px 50px;
+      margin-top: 70px;
+      border-radius: 15px;
+    }
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+    section p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .profile-img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-top: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      display: block;
+      margin-left: 900px;
+      margin-right: auto;
+    }
+    .contact-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .contact-info {
+      flex: 1;
+      font-size: 18px;
+    }
+    .contact-info a {
+      color: lightblue;
+      text-decoration: none;
+    }
+    .contact-info a:hover {
+      color: grey;
+    }
+    .contact-form {
+      flex: 1;
+    }
+    .contact-form form {
+      max-width: 400px;
+    }
+    .contact-form input, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+    }
+    .contact-form button {
+      background: white;
+      color: black;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: grey;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>YASH PATEL</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+  <section id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello! I am Yash Patel. This is my personal portfolio showcasing my journey, skills, and work.</p>
+    <img src="pic.jpg" class="profile-img">
+  </section>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate learner and web developer who enjoys designing creative websites. 
+      I have an interest in coding, problem-solving, and exploring new technologies.
+    </p>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>
+      -HTML, CSS, JavaScript <br>
+      -Web Design <br>
+      -Problem Solving <br>
+      -Team Collaboration
+    </p>
+  </section>
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><b>Email:</b> yashpatel@example.com</p>
+        <p><b>LinkedIn:</b> 
+          <a href="https://www.linkedin.com/in/yash-patel-819417383" target="_blank">
+            linkedin.com/in/yash-patel-819417383
+          </a>
+        </p>
+      </div>
+      <div class="contact-form">
+        <form action="#" method="post">
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required><br><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
